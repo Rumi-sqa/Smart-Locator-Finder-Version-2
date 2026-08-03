@@ -1,0 +1,9 @@
+Smart Locator Finder
+Copyright (c) 2026 Shawkat Imran Rumi. All Rights Reserved.
+
+This product and its source code are proprietary. See LICENSE.txt for the
+full terms. You may use this software, but you may not copy, redistribute,
+rebrand, resell, or publish it as your own. All rights reserved by the author.
+
+Author:  Shawkat Imran Rumi
+Contact: shawkat.imran.sqa@gmail.com

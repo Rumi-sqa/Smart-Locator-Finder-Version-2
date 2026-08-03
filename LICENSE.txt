@@ -1,0 +1,66 @@
+Smart Locator Finder — Proprietary Software License
+====================================================
+
+Copyright (c) 2026 Shawkat Imran Rumi. All Rights Reserved.
+
+This software, including its source code, design, user interface, icons,
+documentation, and all associated files (collectively, the "Software"),
+is the exclusive intellectual property of Shawkat Imran Rumi
+(the "Author"). The Software is protected by copyright law and
+international treaties.
+
+1. GRANT OF USE
+   The Author grants you a limited, non-exclusive, non-transferable,
+   revocable license to install and use the Software for your own
+   personal or internal business/team purposes (including use within the
+   Author's organization or team), free of charge.
+
+2. RESTRICTIONS
+   You may NOT, without the prior written permission of the Author:
+     a) copy, reproduce, or republish the Software or any substantial
+        part of it as your own work;
+     b) distribute, sublicense, sell, rent, lease, or otherwise make the
+        Software available to third parties as a separate product;
+     c) publish the Software (or a modified/rebranded version of it) to
+        the Chrome Web Store, any other extension marketplace, or any app
+        store under your own name or any name other than the Author's;
+     d) remove, alter, or obscure any copyright, trademark, or
+        attribution notice contained in the Software;
+     e) claim authorship of, or represent yourself as the originator of,
+        the Software or any derivative of it;
+     f) create and distribute derivative works based on the Software.
+
+3. PERMITTED INTERNAL MODIFICATION
+   You may modify the Software for your own internal use only. Any such
+   modified copy remains subject to this License and may not be
+   distributed or published outside your organization.
+
+4. SOURCE AVAILABILITY
+   The source code may be published by the Author in a public
+   repository for transparency and internal team access. Public
+   availability of the source code does NOT grant any rights beyond
+   those expressly stated in this License. Viewing or forking the
+   repository does not transfer ownership or waive any of the Author's
+   rights.
+
+5. RESERVATION OF RIGHTS
+   All rights not expressly granted herein are reserved by the Author.
+   The Author retains all right, title, and interest in and to the
+   Software, including all intellectual property rights.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+   This License terminates automatically if you breach any of its terms.
+   Upon termination you must cease all use of the Software and destroy
+   all copies in your possession.
+
+For permissions beyond the scope of this License, contact:
+   Shawkat Imran Rumi — shawkat.imran.sqa@gmail.com
