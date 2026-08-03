@@ -190,6 +190,7 @@
     card.dataset.search = (r.elementName + " " + r.tag + " " + r.categoryLabel + " " + r.recommended.ts + " " + r.xpath).toLowerCase();
     card.dataset.cat = r.category;
     card.dataset.working = r.recommended.count === 1 ? "1" : "0";
+    card.dataset.hasunique = r.locators.some((l) => l.count === 1) ? "1" : "0";
 
     const rb = uniqBadge(r.recommended.count);
 
@@ -223,7 +224,7 @@
       const b = uniqBadge(l.count);
       const isReco = l === r.recommended;
       rows += `
-        <div class="loc-row ${isReco ? "reco" : ""}">
+        <div class="loc-row ${isReco ? "reco" : ""}" data-count="${l.count}">
           <div class="loc-label">${isReco ? '<span class="star">★</span>' : ""}${escapeHtml(l.label)}</div>
           <code class="loc-code">page.${escapeHtml(l.ts)}</code>
           <span class="loc-count ${b.cls}">${b.label}</span>
@@ -286,15 +287,26 @@
   /* ---------- search + filters ---------- */
   function applyFilters() {
     const q = el.search.value.trim().toLowerCase();
-    const workingOnly = el.workingOnly.checked;
+    const uniqueOnly = el.workingOnly.checked;
     let shown = 0;
     Array.from(el.results.children).forEach((card) => {
       if (card.classList.contains("filter-empty")) return;
       const okSearch = !q || (card.dataset.search || "").includes(q);
       const okCat = activeCats.size === 0 || activeCats.has(card.dataset.cat);
-      const okWorking = !workingOnly || card.dataset.working === "1";
-      const show = okSearch && okCat && okWorking;
+      // In "unique only" mode, only hide an element if it has NO unique locator at all.
+      const okUnique = !uniqueOnly || card.dataset.hasunique === "1";
+      const show = okSearch && okCat && okUnique;
       card.classList.toggle("hidden", !show);
+
+      // Within each element, keep or reveal only the unique (working) locator rows.
+      const locRows = card.querySelectorAll(".loc-row");
+      locRows.forEach((row) => {
+        const isUnique = row.getAttribute("data-count") === "1";
+        row.classList.toggle("hidden", uniqueOnly && !isUnique);
+      });
+      // Auto-expand when filtering so the effect is visible without a manual click.
+      if (show) card.classList.toggle("open", uniqueOnly);
+
       if (show) shown++;
     });
     let none = el.results.querySelector(".filter-empty");
